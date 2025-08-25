@@ -16,7 +16,7 @@ const page = () => {
         <Categories />
         <Featured limit={3} />
       </div>
-      <Banner />
+      <Banner />  
       <Statistics />
       <Grow />
       <Banner2 />
