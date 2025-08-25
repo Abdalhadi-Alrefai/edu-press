@@ -1,7 +1,6 @@
 "use client";
 import { useState } from "react";
 import { Course } from "@/constans/interfaces";
-import coursesPosts from "../Info/Courses";
 import CoursesCard from "./CoursesCard";
 import search1 from "@/assets/images/search-1.svg";
 import Icon from "@/assets/images/Icon.svg";
