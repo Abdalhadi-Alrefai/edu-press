@@ -10,11 +10,9 @@ import { useParams } from "next/navigation";
 import React from "react";
 import { useSelector } from "react-redux";
 
-interface showCourseProps {
-  params: { courseId: string };
-}
-const showCourse = ({ params }: showCourseProps) => {
-  const { courseId } = useParams();
+const ShowCourse = () => {
+  const params = useParams();
+  const courseId = params.courseId;
   const courses = useSelector((state: State) => state.courses.courses);
 
   const course = courses.find((c) => c.id === Number(courseId));
@@ -31,16 +29,16 @@ const showCourse = ({ params }: showCourseProps) => {
           breakLinks={[
             { title: "Homepage", href: "" },
             { title: "Courses", href: "courses" },
-            { title: course.title, href: `courses/${course.id}` }
+            { title: course.title, href: `courses/${course.id}` },
           ]}
         />
       </div>
       <CourseHeader />
       <CourseDetails />
       <LeaveComment />
-    <Footer />
+      <Footer />
     </>
   );
 };
 
-export default showCourse;
+export default ShowCourse;
