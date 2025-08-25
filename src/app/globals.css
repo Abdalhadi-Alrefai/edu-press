@@ -1,26 +1,61 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+@theme {
+  /* --spacing : 1px; */
+  --color-primary : #FF782D;
+  --color-border: #F5F5F5;
+  --color-gray : #555555;
+  --color-darkGray: #9D9D9D;
+  --color-LightBorder : #EAEAEA;
+  --color-whiteGrey: #F5F5F5;
+  --color-green : #55BE24;
+  --color-red: #F51A1A;
+  --color-Blue: #2580D5;
+  --color-orange : #F6B40A;
+  --shadow-mainNav : 0 0 30px 1px #374151;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-exo), sans-serif;
+}
+nav {
+  padding: 0 4.6vw;
+}
+.nav-active {
+  background-color: rgba(245, 245, 245, 1);
+}
+.nav-active {
+  color: rgba(255, 120, 45, 1) !important;
+}
+
+.sec-button {
+  display: none;
+}
+
+.categories button,
+.featured-courses button,
+.latest-articles button {
+  background-color: transparent;
+  color: rgba(0, 0, 0, 1);
+  border: 2px solid rgba(157, 157, 157, 1);
+  font-size: 18px;
+}
+
+
+
+@media screen and (max-width: 768px) {
+  html {
+    font-size: 14px;
+  }
+
+  .hero {
+    background-image: url(./../assets/images/background-mobile.png) !important;
+  }
+
+  .banner {
+    background-image: url(./../assets/images/backgroud-banner-1.png) !important;
+  }
+  .sec-button {
+    display: block !important;
+  }
 }
