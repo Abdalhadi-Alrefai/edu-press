@@ -16,3 +16,22 @@ export interface Course {
   isFree?: boolean;
   rating?: number
 }
+
+export interface Article {
+  id: number;
+  image: StaticImageData;
+  title: string;
+  by: string;
+  commentsCounter: number;
+  category: string;
+  subject: string;
+  comments: {
+    userImage: StaticImageData;
+    name: string;
+    date: string;
+    content: string;
+  }[];
+  tags: string[];
+  date: string;
+  desc: string;
+}

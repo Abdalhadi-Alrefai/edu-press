@@ -2,9 +2,9 @@ import React from "react";
 import Pagination from "@mui/material/Pagination";
 
 interface PaginationProps {
-  currentPage: number;
-  totalPages: number;
-  onPageChange: (page: number) => void;
+  currentPage?: number;
+  totalPages?: number;
+  onPageChange?: (page: number) => void;
 }
 
 const PaginationComponent = ({
@@ -17,7 +17,7 @@ const PaginationComponent = ({
       <Pagination
         count={totalPages}
         page={currentPage}
-        onChange={(_, value) => onPageChange(value)}
+        onChange={(_, value) => onPageChange?.(value)}
         size="large"
         className="mx-auto w-max"
         sx={{

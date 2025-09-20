@@ -1,5 +1,4 @@
 import React from 'react'
-import './FooterStyle.css'
 import logo from '@/assets/images/logo/LOGO.svg'
 import Link from 'next/link'
 import { FaFacebookF, FaInstagram, FaPinterestP, FaYoutube } from 'react-icons/fa'
@@ -8,7 +7,7 @@ import { AiFillInstagram } from 'react-icons/ai'
 
 const Footer = () => {
   return (
-    <footer>
+    <footer className='bg-whiteGrey'>
       <div className="main-footer py-12 px-16 max-md:px-5 flex justify-between gap-8 max-lg:flex-wrap max-sm:flex-col">
         <div className="left max-w-md">
           <img src={logo.src} alt="" />
